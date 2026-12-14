@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TimeTable</title>
+</head>
+
+<body>
+    <table border="1">
+        <caption>My Weekly Class TimeTable</caption>
+
+        <!-- Table header -->
+        <thead>
+            <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Monday</th>
+                <th scope="col">Tuesday</th>
+                <th scope="col">Wednesday</th>
+                <th scope="col">Thursday</th>
+                <th scope="col">Friday</th>
+            </tr>
+        </thead>
+
+        <!-- Table Body: Weekly Lessons -->
+        <tbody>
+            <tr>
+                <th scope="row">8:00 - 9:00 AM</th>
+                <td>Web Development</td>
+                <td>Database Management Systems</td>
+                <td>Artificial Intelligence</td>
+                <td>Software Engineering</td>
+                <td>Computer Networks</td>
+            </tr>
+
+            <tr>
+                <th scope="row">9:00 - 10:00 AM</th>
+                <td>Physics</td>
+                <td>Web Development</td>
+                <td>Database Management Systems</td>
+                <td>Computer Networks</td>
+                <td>Software Engineering</td>
+            </tr>
+
+            <!-- Break period spanning all weekdays -->
+            <tr>
+                <th scope="row">10:00 - 10:30 AM</th>
+                <td colspan="5" align="center">
+                    <b>BREAK PERIOD</b>
+                </td>
+            </tr>
+
+            <tr>
+                <th scope="row">10:30 - 11:30 AM</th>
+                <td>Software Engineering</td>
+                <td>Computer Networks</td>
+                <td rowspan="2">Data Structures & Algorithms</td> <!-- Double lecture period -->
+                <td>Artificial Intelligence</td>
+                <td>Web Development</td>
+            </tr>
+
+            <tr>
+                <th scope="row">11:30AM - 12:30 PM</th>
+                <td>Database Management Systems</td>
+                <td>Physics</td>
+                <td>Web Development</td>
+                <td>Artificial Intelligence</td>
+            </tr>
+
+            <tr>
+                <th scope="row">12:30 - 1:30 PM</th>
+                <td>Computer Networks</td>
+                <td>Artificial Intelligence</td>
+                <td>Physics</td>
+                <td>Database Management Systems</td>
+                <td>Data Structures & Algorithms</td>
+            </tr>
+
+            <tr>
+                <th scope="row">1:30 - 2:30 PM</th>
+                <td>Data Structures & Algorithms</td>
+                <td>Software Engineering</td>
+                <td>Artificial Intelligence</td>
+                <td>Computer Networks</td>
+                <td>Database Management Systems</td>
+            </tr>
+        </tbody>
+
+        <!-- Table Footer: Programme Information -->
+        <tfoot>
+            <tr>
+                <td colspan="6" align="center">
+                    <b>Programme:</b> B.Sc Computer Science <br><b>Level:</b>300L
+                </td>
+            </tr>
+        </tfoot>
+
+
+    </table>
+</body>
+
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+
+<body>
+
+    <h1>STUDENT REGISTRATION FORM</h1>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Student details</legend>
+
+            <label for="fullname">Full name</label>
+            <input type="text" id="fullname" name="fullname" required> <br><br>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required> <br><br>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required> <br><br>
+
+            <label for="date">Date of Birth</label>
+            <input type="date" id="date" name="date" required> <br><br>
+
+
+            <label>Gender</label>
+            <input type="radio" id="male" name="gender" value="Male" required>
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label> <br><br>
+
+
+
+            <label for="course">Course</label>
+            <select name="course" id="course" required>
+                <option value="">Select a course</option>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="Javascript">JavaScript</option>
+            </select> <br> <br>
+
+
+            <label>Interests</label> <br>
+            <input type="checkbox" id="web" name="interest" value="Web Development">
+            <label for="web">Web Development</label><br>
+
+            <input type="checkbox" id="software" name="interest" value="Software Engineering">
+            <label for="software">Software Engineering</label><br>
+
+            <input type="checkbox" id="ai" name="interest" value="Artificial Intelligence">
+            <label for="ai">Artificial Intelligence</label><br> <br>
+
+
+            <label for="message">Message: What do you hope to achieve from this course?</label><br>
+            <textarea name="message" id="message" rows="5" cols="50" placeholder="Enter your message here"></textarea>
+            <br> <br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+
+        </fieldset>
+
+    </form>
+
+</body>
+
+</html>
