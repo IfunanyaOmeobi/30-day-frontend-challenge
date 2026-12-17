@@ -1,3 +1,12 @@
 /* Main stylesheet for Day 10 */
 body
-{ background-color: #f4f7fb; }
+{ background-color: #f4f7fb; 
+}
+
+p{ 
+  color: red;
+}
+
+h2{ 
+  color: blue;
+}
