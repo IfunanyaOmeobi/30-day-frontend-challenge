@@ -1,12 +1,51 @@
-/* Main stylesheet for Day 10 */
+* {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
 body {
     background-color: #f4f7fb;
 }
 
-p {
-    color: red;
+
+
+h1 {
+    color: navy;
+    font-weight: bolder;
+    text-align: center;
 }
 
-h2 {
-    color: blue;
+#main-title {
+    letter-spacing: normal;
+    text-transform: uppercase;
+}
+
+
+#second-title {
+    text-align: center;
+    font-size: x-large;
+    font-weight: bold;
+    color: red;
+
+
+}
+
+
+h1, h2, h3 {
+    color: navy;
+
+}
+
+
+p {
+    color: black;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.card {
+    text-align: justify;
+
 }
