@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Positioning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <h1 id="top">Learning CSS Positioning</h1>
+
+    <!-- Sticky navigation bar that remains visible when scrolling -->
+    <nav class="navbar">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact-me">Contact</a>
+    </nav>
+
+
+
+    <section id="about" class="card">
+        <h2>About Me</h2>
+
+        <!-- Profile card containing the badge -->
+        <div class="profile-card">
+
+
+            <!-- Badge positioned at the top-right corner of the profile card -->
+            <span class="badge">NEW</span>
+            <p>I am a Computer Science graduate with a background in graphic design and publishing. I am passionate
+                about technology, creativity, and building useful digital solutions. I enjoy learning, solving problems,
+                and developing my software engineering skills.</p>
+        </div>
+
+
+
+
+    </section>
+
+
+    <!-- Skills section showing relative and absolute positioning and their stacking-->
+    <section id="skills" class="card">
+        <h2>Skills</h2>
+        <div id="overlap">
+            <p>I have experience in graphic design, publishing. </p>
+
+            <div id="overlapp">
+                <p>I am also developing my skills in software
+                    engineering, with an interest in web development, mobile applications, and artificial intelligence.
+                </p>
+            </div>
+        </div>
+
+
+
+    </section>
+
+
+    <!-- Contact section containing different contact links -->
+    <section id="contact-me" class="card">
+        <h2>Contact Me</h2>
+        <div id="contact">
+            <a href="tel:+2349039025757">Call</a>
+            <a href="mailto:ifuscoanasmin1@gmail.com">Email</a>
+            <a href="https://github.com/IfunanyaOmeobi" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+
+    </section>
+
+
+    <!-- Fixed back-to-top link that remains in the corner while scrolling -->
+    <a href="#top" class="back-to-top">Back to Top</a>
+
+</body>
+
+</html>
